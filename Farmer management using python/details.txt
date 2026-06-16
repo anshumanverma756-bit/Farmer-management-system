@@ -1,0 +1,10 @@
+{
+    "farmers": [],
+    "crops": [],
+    "irrigation": [],
+    "land": [],
+    "fertilizer_and_pesticide": [],
+    "harvests": [],
+    "sales": [],
+    "report": []
+}
